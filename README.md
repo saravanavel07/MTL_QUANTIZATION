@@ -1,6 +1,16 @@
 # MTL Quantization for Multi-Task Learning
 
-A research project exploring model compression in **multi-task dense prediction** with PyTorch. The experiments combine a shared ResNet-18 feature extractor with task-specific prediction heads and investigate quantization, sparsity, model size, and inference performance on the NYU-v2 dataset.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:10172a,45:2563eb,100:8b5cf6&text=MTL%20Quantization&fontSize=48&fontColor=ffffff&animation=twinkling&stroke=60a5fa" alt="Animated particle-wave banner for MTL Quantization" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=700&color=60A5FA&center=true&vCenter=true&width=760&lines=Compressing+multi-task+vision+models;Semantic+segmentation+%7C+surface+normals+%7C+depth;PyTorch+experiments+and+quantization+analysis" alt="Animated project description" />
+</p>
+
+A research project exploring model compression in **multi-task dense prediction** with PyTorch. The experiments combine a shared ResNet-18 feature extractor with task-specific prediction heads and investigate custom DGMS layer conversion, sparsity, and PyTorch quantization.
+
+> The animated banner and typing text are decorative README visuals hosted externally. They do not represent live training, model inference, or experiment results.
 
 ## Project at a glance
 
@@ -26,7 +36,13 @@ The shared representation is produced by a pretrained ResNet-18 backbone. Each t
 | Matplotlib and Seaborn | Plotting and experiment visualization |
 | TensorBoard | Training summaries and histogram logging via PyTorch's TensorBoard integration |
 
-The project explores two related compression workflows: custom `DGMSConv` layer conversion and sparsity analysis, and PyTorch's built-in quantization flow in the model-size evaluation script. These workflows are experimental and are not necessarily enabled by default.
+The project explores two related compression workflows: custom `DGMSConv` layer conversion and sparsity analysis, and PyTorch's built-in quantization flow in the model-size evaluation script. These are research experiments and may require environment-specific setup.
+
+## Live motion and animations
+
+The animated particle-wave banner and typing line above add motion and energy to the project page. The banner uses a colorful flowing visual, while the text cycles through the project's main themes. GitHub may cache these externally hosted images, and some Markdown viewers or privacy settings may block animation.
+
+For actual experiment progress and visualizations, run the training or notebook workflows and inspect their logs, TensorBoard summaries, and generated plots. The README animations are decorative and are not a live metrics dashboard.
 
 ## Repository structure
 
@@ -66,7 +82,7 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-The dependency file includes NumPy, pandas, scikit-learn, Matplotlib, Seaborn, Jupyter, PyTorch, Torchvision, and tqdm. Install a PyTorch build compatible with your operating system and CUDA setup if you plan to use a GPU. TensorBoard support may also require installing `tensorboard` separately in your environment.
+The dependency file includes NumPy, pandas, scikit-learn, Matplotlib, Seaborn, Jupyter, PyTorch, Torchvision, and tqdm. Install a PyTorch build compatible with your operating system and CUDA setup if needed.
 
 ## Data and configuration
 
@@ -76,7 +92,7 @@ The training and evaluation scripts expect the **NYU-v2** dataset and currently 
 2. Change the `dataroot` and checkpoint/output paths in the script you intend to run to match your local setup.
 3. Ensure `TreeMTL` and the required `DGMSParent` modules can be imported.
 
-The checked-in scripts include absolute paths from the original experiment environment, so they will not work unchanged on most machines. `MTL_test2.py` also calls `.cuda()` directly; as written, it expects a CUDA-enabled environment.
+The checked-in scripts include absolute paths from the original experiment environment, so they will not work unchanged on most machines. `MTL_test2.py` also calls `.cuda()` directly; as written, it expects a CUDA-capable setup unless you adapt the device handling.
 
 ## Running experiments
 
@@ -86,7 +102,7 @@ The primary training script is:
 python MTL_test2.py
 ```
 
-In the current script, `perform_quantization` is set to `False` by default. Review the configuration near the top of the file before running and enable the appropriate workflow only after verifying the custom dependencies, dataset, paths, and hardware setup.
+In the current script, `perform_quantization` is set to `False` by default. Review the configuration near the top of the file before running and enable the appropriate workflow only after verifying the data, checkpoint, and device paths.
 
 Other entry points include:
 
@@ -104,7 +120,7 @@ The repository includes code and result files for examining:
 - Inference timing and potential speedup
 - Experiment trends visualized with plots and error bars
 
-Results depend on the dataset preparation, model/checkpoint, quantization configuration, device, and software versions. Treat saved text files and plots as experiment artifacts rather than guaranteed benchmark results.
+Results depend on the dataset preparation, model/checkpoint, quantization configuration, device, and software versions. Treat saved text files and plots as experiment artifacts rather than guaranteed benchmarks.
 
 ## Reproducibility notes
 
