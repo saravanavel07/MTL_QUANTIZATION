@@ -1,7 +1,7 @@
 # MTL Quantization for Multi-Task Learning
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:10172a,45:2563eb,100:8b5cf6&text=MTL%20Quantization&fontSize=48&fontColor=ffffff&animation=twinkling&stroke=60a5fa" alt="Animated MTL Quantization banner" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:10172a,45:2563eb,100:8b5cf6&text=MTL%20Quantization&fontSize=48&fontColor=ffffff&animation=twinkling&stroke=60a5fa" alt="Animated MTL Quantization banner with twinkling particle details" />
 </p>
 
 <p align="center">
@@ -25,19 +25,19 @@ The shared representation is produced by a pretrained ResNet-18 backbone. Each t
 ## Tech stack
 
 <p align="center">
-  <a href="https://www.python.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="88" height="88" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://pytorch.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="88" height="88" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://jupyter.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" width="88" height="88" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://numpy.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" width="88" height="88" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://pandas.pydata.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="pandas" width="88" height="88" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://scikit-learn.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="88" height="88" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://matplotlib.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="88" height="88" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://seaborn.pydata.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/seaborn/seaborn-original.svg" alt="Seaborn" width="88" height="88" /></a>
+  <a href="https://www.python.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="64" height="64" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://pytorch.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="64" height="64" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://jupyter.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" width="64" height="64" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://numpy.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" width="64" height="64" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://pandas.pydata.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="pandas" width="64" height="64" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://scikit-learn.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="64" height="64" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://matplotlib.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="64" height="64" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://seaborn.pydata.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/seaborn/seaborn-original.svg" alt="Seaborn" width="64" height="64" /></a>
 </p>
 
 <p align="center"><strong>Python · PyTorch · Jupyter · NumPy · pandas · scikit-learn · Matplotlib · Seaborn</strong></p>
 
-The icons link to each technology's official website. They are loaded from the Devicon icon CDN; the animated header above is a visual effect, not a live experiment dashboard.
+The icons link to each technology's official website. They use the original Devicon logos at a medium 64 px size; the animated header above is a visual effect, not a live experiment dashboard.
 
 | Component | Purpose in this project |
 |---|---|
@@ -55,7 +55,7 @@ The project explores two related compression workflows: custom `DGMSConv` layer 
 
 ## Live motion and animations
 
-The animated particle-wave banner and typing line above add motion to the project page. The banner uses a colorful flowing visual, while the text cycles through the project's main themes. GitHub loads these visuals from external image services, so they require an internet connection and may be subject to those services' availability.
+The animated particle-wave banner and typing line above add motion to the project page. The banner's twinkling animation adds small particle-like details over the flowing visual, while the text cycles through the project's main themes. GitHub loads these visuals from external image services, so they require an internet connection and may be subject to those services' availability.
 
 For actual experiment progress and visualizations, run the training or notebook workflows and inspect their logs, TensorBoard summaries, and generated plots. The README animations are decorative and do not update from a running experiment.
 
