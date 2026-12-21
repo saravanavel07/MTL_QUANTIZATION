@@ -1,65 +1,119 @@
-# MTL Quantization for Multi-Task Learning
+# MTL Quantization
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:10172a,45:2563eb,100:8b5cf6&text=MTL%20Quantization&fontSize=48&fontColor=ffffff&animation=twinkling&stroke=60a5fa" alt="Animated MTL Quantization banner with twinkling particle details" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=700&color=60A5FA&center=true&vCenter=true&width=760&lines=Compressing+multi-task+vision+models;PyTorch+%7C+Quantization+%7C+Sparse+Learning;Segmentation+%7C+Depth+%7C+Surface+Normals" alt="Animated project tagline" />
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/mtl-3d-banner.svg">
+  <img src="assets/mtl-3d-banner.svg" width="100%" alt="Animated 3D-style visualization of a shared ResNet-18 feature backbone feeding semantic segmentation, surface-normal, and depth task heads">
+</picture>
 
-A research project exploring model compression in **multi-task dense prediction** with PyTorch. The experiments combine a shared ResNet-18 feature extractor with task-specific prediction heads and investigate sparsity and quantization workflows.
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org/)
+[![License: Research](https://img.shields.io/badge/License-Not%20Specified-6B7280?style=for-the-badge)](#license)
 
-> The animated banner and typing text are decorative README visuals hosted externally. They do not represent live training, model inference, or experiment results.
+</div>
 
-## Project at a glance
+> **One shared vision backbone. Three dense-prediction tasks. Quantization and sparsity experiments.**
 
-The model is configured to predict three tasks from the same input:
+This repository explores model compression for **multi-task dense prediction**. A pretrained **ResNet-18** backbone extracts shared features, while **ASPP task heads** predict semantic segmentation, surface normals, and depth from one input image.
 
-- **Semantic segmentation** (`segment_semantic`, 40 classes)
-- **Surface-normal estimation** (`normal`, 3 channels)
-- **Depth estimation** (`depth_zbuffer`, 1 channel)
+<div align="center">
 
-The shared representation is produced by a pretrained ResNet-18 backbone. Each task has its own ASPP-based output head. Training and validation use task-specific losses and metrics.
+| `SHARED FEATURE BACKBONE` | `TASK-SPECIFIC LEARNING` | `MODEL COMPRESSION` |
+|:---:|:---:|:---:|
+| ResNet-18 | Segmentation · Normals · Depth | DGMS sparsity · Quantization |
 
-## Tech stack
+</div>
 
-<p align="center">
-  <a href="https://www.python.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="64" height="64" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://pytorch.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="64" height="64" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://jupyter.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" width="64" height="64" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://numpy.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" width="64" height="64" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://pandas.pydata.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="pandas" width="64" height="64" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://scikit-learn.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="64" height="64" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://matplotlib.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="64" height="64" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://seaborn.pydata.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/seaborn/seaborn-original.svg" alt="Seaborn" width="64" height="64" /></a>
-</p>
+---
 
-<p align="center"><strong>Python · PyTorch · Jupyter · NumPy · pandas · scikit-learn · Matplotlib · Seaborn</strong></p>
+## Three-dimensional system view
 
-The icons link to each technology's official website. They use the original Devicon logos at a medium 64 px size; the animated header above is a visual effect, not a live experiment dashboard.
+The animated SVG above visualizes the project architecture as a 3D-style data flow:
 
-| Component | Purpose in this project |
-|---|---|
-| Python and Jupyter Notebook | Experiment scripts and interactive exploration (`MTL_test2.py`, `MTL_test1.ipynb`) |
-| PyTorch | Neural-network modules, training, optimization, checkpointing, and tensor operations |
-| Torchvision | ResNet-18 backbone and image utilities |
-| NYU-v2 dataset utilities (`TreeMTL`) | Dataset loading, task losses, task metrics, and ASPP task heads |
-| DGMS components (`DGMSParent`) | Custom convolution modules and sparsity-related utilities used in the DGMS experiments |
-| PyTorch quantization | Eager-mode quantization utilities in `print_size_of_model.py`, including quant/dequant stubs and model size comparisons |
-| NumPy and tqdm | Numeric processing and progress reporting |
-| Matplotlib and Seaborn | Plotting and experiment visualization |
-| TensorBoard | Training summaries and histogram logging via PyTorch's TensorBoard integration |
+```mermaid
+flowchart LR
+    I["🖼️ NYU-v2 RGB Input"] --> B["ResNet-18<br/>Shared Backbone"]
+    B --> S["Semantic<br/>Segmentation"]
+    B --> N["Surface<br/>Normals"]
+    B --> D["Depth<br/>Estimation"]
+    B -.-> C["Compression<br/>DGMS + Quantization"]
 
-The project explores two related compression workflows: custom `DGMSConv` layer conversion and sparsity analysis, and PyTorch's built-in quantization flow in the model-size evaluation script. These are research experiments, not a packaged production service.
+    style I fill:#0F172A,stroke:#60A5FA,color:#F8FAFC
+    style B fill:#172554,stroke:#67E8F9,color:#F8FAFC
+    style S fill:#164E63,stroke:#22D3EE,color:#F8FAFC
+    style N fill:#312E81,stroke:#A78BFA,color:#F8FAFC
+    style D fill:#1E3A8A,stroke:#60A5FA,color:#F8FAFC
+    style C fill:#3B0764,stroke:#C084FC,color:#F8FAFC
+```
 
-## Live motion and animations
+| Task | Output | Project configuration |
+|---|---:|---|
+| Semantic segmentation | 40 classes | `segment_semantic` |
+| Surface-normal estimation | 3 channels | `normal` |
+| Depth estimation | 1 channel | `depth_zbuffer` |
 
-The animated particle-wave banner and typing line above add motion to the project page. The banner's twinkling animation adds small particle-like details over the flowing visual, while the text cycles through the project's main themes. GitHub loads these visuals from external image services, so they require an internet connection and may be subject to those services' availability.
+---
 
-For actual experiment progress and visualizations, run the training or notebook workflows and inspect their logs, TensorBoard summaries, and generated plots. The README animations are decorative and do not update from a running experiment.
+## Live motion, not live training
 
-## Repository structure
+The banner is a repository-hosted animated SVG: it floats, pulses, and sends moving signal particles through the architecture. It does **not** connect to a running job or update from live experiment data.
+
+Run the scripts and open TensorBoard or generated plots for real training and evaluation information.
+
+---
+
+## Results and experiment visuals
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Compression rates</strong><br/>
+      <img src="graphs/compression_rates.png" width="100%" alt="Compression rates graph">
+    </td>
+    <td align="center" width="50%">
+      <strong>Segmentation accuracy</strong><br/>
+      <img src="graphs/task_seg_acc.png" width="100%" alt="Semantic segmentation accuracy graph">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Model load timing</strong><br/>
+      <img src="graphs/model_load_timings.png" width="100%" alt="Model load timing graph">
+    </td>
+    <td align="center" width="50%">
+      <strong>Evaluation timing</strong><br/>
+      <img src="graphs/evaluation_time.png" width="100%" alt="Evaluation timing graph">
+    </td>
+  </tr>
+</table>
+
+</div>
+
+Saved plots and text logs are experiment artifacts. They are tied to the original dataset, hardware, checkpoint, and software environment.
+
+---
+
+## Technology stack
+
+| Core | Data and visualization | Compression |
+|---|---|---|
+| PyTorch · Torchvision · Python | NumPy · pandas · scikit-learn · Jupyter | DGMS custom convolution |
+| ResNet-18 · ASPP task heads | Matplotlib · Seaborn · TensorBoard | PyTorch eager quantization |
+
+The project combines two research workflows:
+
+1. **DGMS sparsity workflow** — converts convolution layers to `DGMSConv` and analyzes sparse structure.
+2. **PyTorch quantization workflow** — evaluates quantized modules, model size, loading, and inference behavior.
+
+These are research experiments, not a packaged production service.
+
+---
+
+## Repository map
 
 ```text
 MTL_QUANTIZATION/

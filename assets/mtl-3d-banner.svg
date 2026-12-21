@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080D1F"/>
+      <stop offset=".52" stop-color="#101C42"/>
+      <stop offset="1" stop-color="#24134A"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#C4B5FD"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#93C5FD"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#60A5FA" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#020617" flood-opacity=".75"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <style>
+      .float-a{animation:floatA 5s ease-in-out infinite}
+      .float-b{animation:floatB 6s ease-in-out infinite}
+      .pulse{animation:pulse 2.8s ease-in-out infinite}
+      .dash{stroke-dasharray:10 14;animation:flow 4s linear infinite}
+      .dot-a{animation:dotA 4s ease-in-out infinite}
+      .dot-b{animation:dotB 4.8s ease-in-out infinite}
+      .dot-c{animation:dotC 5.2s ease-in-out infinite}
+      .title{animation:titleIn 1.2s cubic-bezier(.2,.8,.2,1) both}
+      @keyframes floatA{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+      @keyframes floatB{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(8px) rotate(.5deg)}}
+      @keyframes pulse{0%,100%{opacity:.55;transform:scale(.96)}50%{opacity:1;transform:scale(1.05)}}
+      @keyframes flow{to{stroke-dashoffset:-48}}
+      @keyframes dotA{0%,100%{transform:translate(0,0);opacity:.3}50%{transform:translate(72px,-20px);opacity:1}}
+      @keyframes dotB{0%,100%{transform:translate(0,0);opacity:.3}50%{transform:translate(58px,12px);opacity:.9}}
+      @keyframes dotC{0%,100%{transform:translate(0,0);opacity:.25}50%{transform:translate(92px,-5px);opacity:.85}}
+      @keyframes titleIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <ellipse cx="760" cy="180" rx="350" ry="190" fill="url(#glow)" filter="url(#blur)" opacity=".55"/>
+  <g opacity=".15" stroke="#93C5FD" stroke-width="1">
+    <path d="M0 70H1200M0 140H1200M0 210H1200M0 280H1200"/>
+    <path d="M120 0V360M240 0V360M360 0V360M480 0V360M600 0V360M720 0V360M840 0V360M960 0V360M1080 0V360"/>
+  </g>
+
+  <g class="title" filter="url(#shadow)">
+    <rect x="44" y="46" width="482" height="268" rx="24" fill="#111827" fill-opacity=".72" stroke="#60A5FA" stroke-opacity=".24"/>
+    <rect x="44" y="46" width="482" height="268" rx="24" fill="none" stroke="url(#blue)" stroke-opacity=".16"/>
+    <circle cx="78" cy="82" r="5" fill="#67E8F9"/>
+    <circle cx="94" cy="82" r="5" fill="#8B5CF6"/>
+    <circle cx="110" cy="82" r="5" fill="#3B82F6"/>
+    <text x="78" y="124" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial" font-size="38" font-weight="800">MTL QUANTIZATION</text>
+    <text x="78" y="158" fill="#93C5FD" font-family="JetBrains Mono,Consolas,monospace" font-size="16">MULTI-TASK LEARNING · PYTORCH</text>
+    <g transform="translate(78 188)">
+      <rect width="138" height="36" rx="18" fill="#22D3EE" fill-opacity=".12" stroke="#67E8F9" stroke-opacity=".5"/>
+      <circle cx="18" cy="18" r="5" fill="#67E8F9" class="pulse"/>
+      <text x="32" y="23" fill="#DDF7FF" font-family="Inter,Segoe UI,Arial" font-size="13" font-weight="700">SEGMENTATION</text>
+      <rect x="150" width="112" height="36" rx="18" fill="#8B5CF6" fill-opacity=".12" stroke="#C4B5FD" stroke-opacity=".5"/>
+      <circle cx="168" cy="18" r="5" fill="#C4B5FD" class="pulse"/>
+      <text x="182" y="23" fill="#F3E8FF" font-family="Inter,Segoe UI,Arial" font-size="13" font-weight="700">NORMALS</text>
+      <rect x="274" width="112" height="36" rx="18" fill="#3B82F6" fill-opacity=".12" stroke="#93C5FD" stroke-opacity=".5"/>
+      <circle cx="292" cy="18" r="5" fill="#93C5FD" class="pulse"/>
+      <text x="306" y="23" fill="#DBEAFE" font-family="Inter,Segoe UI,Arial" font-size="13" font-weight="700">DEPTH</text>
+    </g>
+    <text x="78" y="274" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial" font-size="14">SPARSE SHARED FEATURES · TASK-SPECIFIC HEADS</text>
+  </g>
+
+  <g class="float-a" filter="url(#shadow)">
+    <path d="M650 178L730 132L810 178L730 224Z" fill="#172554" stroke="#93C5FD" stroke-width="2"/>
+    <path d="M650 178V238L730 284V224Z" fill="#111C38" stroke="#60A5FA" stroke-width="2"/>
+    <path d="M810 178V238L730 284V224Z" fill="#1E2B55" stroke="#8B5CF6" stroke-width="2"/>
+    <ellipse cx="730" cy="178" rx="46" ry="24" fill="#0F172A" stroke="#67E8F9" stroke-width="2"/>
+    <ellipse cx="730" cy="178" rx="27" ry="14" fill="#67E8F9" fill-opacity=".18" stroke="#67E8F9" class="pulse"/>
+  </g>
+
+  <g class="float-b">
+    <g transform="translate(850 86)">
+      <path d="M0 38L76 0L152 38L76 76Z" fill="#1E293B" stroke="#67E8F9" stroke-width="2"/>
+      <path d="M0 38V96L76 134V76Z" fill="#111827" stroke="#22D3EE" stroke-width="2"/>
+      <path d="M152 38V96L76 134V76Z" fill="#172554" stroke="#60A5FA" stroke-width="2"/>
+      <text x="76" y="59" text-anchor="middle" fill="#DDF7FF" font-family="Inter,Segoe UI,Arial" font-size="14" font-weight="800">SEGMENT</text>
+    </g>
+    <g transform="translate(980 144)">
+      <path d="M0 31L62 0L124 31L62 62Z" fill="#2E2254" stroke="#C4B5FD" stroke-width="2"/>
+      <path d="M0 31V78L62 109V62Z" fill="#1E1B4B" stroke="#A78BFA" stroke-width="2"/>
+      <path d="M124 31V78L62 109V62Z" fill="#312E81" stroke="#8B5CF6" stroke-width="2"/>
+      <text x="62" y="49" text-anchor="middle" fill="#F5F3FF" font-family="Inter,Segoe UI,Arial" font-size="12" font-weight="800">NORMAL</text>
+    </g>
+    <g transform="translate(884 242)">
+      <path d="M0 31L62 0L124 31L62 62Z" fill="#172554" stroke="#93C5FD" stroke-width="2"/>
+      <path d="M0 31V78L62 109V62Z" fill="#17213D" stroke="#60A5FA" stroke-width="2"/>
+      <path d="M124 31V78L62 109V62Z" fill="#1E3A8A" stroke="#3B82F6" stroke-width="2"/>
+      <text x="62" y="49" text-anchor="middle" fill="#DBEAFE" font-family="Inter,Segoe UI,Arial" font-size="12" font-weight="800">DEPTH</text>
+    </g>
+  </g>
+
+  <g stroke="#67E8F9" stroke-width="2" fill="none" opacity=".78">
+    <path class="dash" d="M810 178C850 178 850 124 926 124"/>
+    <path class="dash" d="M810 178C900 178 922 180 980 175"/>
+    <path class="dash" d="M810 178C850 230 872 273 884 273"/>
+  </g>
+  <g fill="#67E8F9">
+    <circle class="dot-a" cx="812" cy="178" r="5"/>
+    <circle class="dot-b" cx="812" cy="178" r="4"/>
+    <circle class="dot-c" cx="812" cy="178" r="3"/>
+  </g>
+
+  <g transform="translate(1128 48)">
+    <circle cx="16" cy="16" r="16" fill="#10B981" fill-opacity=".12"/>
+    <circle cx="16" cy="16" r="6" fill="#34D399" class="pulse"/>
+  </g>
+</svg>
