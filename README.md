@@ -1,11 +1,11 @@
 # MTL Quantization for Multi-Task Learning
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:10172a,45:2563eb,100:8b5cf6&text=MTL%20Quantization&fontSize=48&fontColor=ffffff&animation=twinkling&stroke=60a5fa" alt="Animated MTL Quantization banner with twinkling particle details" />
+  <img src="./assets/mtl-3d-hero.svg" alt="Animated 3D MTL Quantization neural-network hero" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=700&color=60A5FA&center=true&vCenter=true&width=760&lines=Compressing+multi-task+vision+models;PyTorch+%7C+Quantization+%7C+Sparse+Learning;Segmentation+%7C+Depth+%7C+Surface+Normals" alt="Animated project tagline" />
+  <img src="./assets/mtl-typing.svg" alt="Animated MTL Quantization project tagline" />
 </p>
 
 A research project exploring model compression in **multi-task dense prediction** with PyTorch. The experiments combine a shared ResNet-18 feature extractor with task-specific prediction heads and investigate sparsity and quantization workflows.
@@ -53,11 +53,17 @@ The icons link to each technology's official website. They use the original Devi
 
 The project explores two related compression workflows: custom `DGMSConv` layer conversion and sparsity analysis, and PyTorch's built-in quantization flow in the model-size evaluation script. These are research experiments, not a packaged production service.
 
-## Live motion and animations
+## Live 3D system flow
 
-The animated particle-wave banner and typing line above add motion to the project page. The banner's twinkling animation adds small particle-like details over the flowing visual, while the text cycles through the project's main themes. GitHub loads these visuals from external image services, so they require an internet connection and may be subject to those services' availability.
+<p align="center">
+  <img src="./assets/mtl-3d-pipeline.svg" alt="Animated 3D architecture showing a shared backbone and three task heads" />
+</p>
 
-For actual experiment progress and visualizations, run the training or notebook workflows and inspect their logs, TensorBoard summaries, and generated plots. The README animations are decorative and do not update from a running experiment.
+<p align="center">
+  <img src="./assets/mtl-3d-quantization.svg" alt="Animated 3D quantization pipeline from floating-point weights to sparse and integer formats" />
+</p>
+
+The scenes are lightweight, repository-hosted SVG animations: shared-feature extraction, task-specific ASPP heads, sparsity, and FP32-to-INT8 quantization. The visuals are decorative and do not represent live training or inference results.
 
 ## Repository structure
 

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+  <title id="title">3D model compression flow</title>
+  <desc id="desc">Floating point weights are pruned with sparsity and converted to 8-bit integers.</desc>
+  <defs>
+    <linearGradient id="qbg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#172554"/></linearGradient>
+    <filter id="qs"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#020617" flood-opacity=".7"/></filter>
+  </defs>
+  <rect width="1000" height="260" rx="20" fill="url(#qbg)"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#e2e8f0" font-weight="700">
+    <text x="500" y="35" font-size="20" letter-spacing="3">MODEL COMPRESSION PIPELINE</text>
+  </g>
+  <g filter="url(#qs)" transform="translate(170 125)">
+    <animateTransform attributeName="transform" type="translate" values="170 125;170 115;170 125" dur="3s" repeatCount="indefinite"/>
+    <path d="M-72-40L0-78l72 38-72 40z" fill="#60a5fa" stroke="#bfdbfe"/><path d="M-72-40L0 0v80l-72-40z" fill="#1d4ed8"/><path d="M72-40L0 0v80l72-40z" fill="#1e3a8a"/>
+    <g fill="#dbeafe"><circle cx="-28" cy="-12" r="5"/><circle cx="8" cy="-31" r="5"/><circle cx="35" cy="-12" r="5"/><circle cx="-28" cy="34" r="5"/><circle cx="8" cy="15" r="5"/><circle cx="35" cy="34" r="5"/></g>
+  </g>
+  <g filter="url(#qs)" transform="translate(500 125)">
+    <animateTransform attributeName="transform" type="translate" values="500 125;500 115;500 125" dur="3.4s" repeatCount="indefinite"/>
+    <path d="M-72-40L0-78l72 38-72 40z" fill="#a78bfa" stroke="#ede9fe"/><path d="M-72-40L0 0v80l-72-40z" fill="#6d28d9"/><path d="M72-40L0 0v80l72-40z" fill="#4c1d95"/>
+    <g fill="#ede9fe"><rect x="-42" y="-18" width="9" height="9" rx="2"/><rect x="2" y="-34" width="9" height="9" rx="2"/><rect x="26" y="-8" width="9" height="9" rx="2"/><rect x="-42" y="28" width="9" height="9" rx="2"/><rect x="2" y="14" width="9" height="9" rx="2"/></g>
+  </g>
+  <g filter="url(#qs)" transform="translate(830 125)">
+    <animateTransform attributeName="transform" type="translate" values="830 125;830 115;830 125" dur="3.8s" repeatCount="indefinite"/>
+    <path d="M-72-40L0-78l72 38-72 40z" fill="#2dd4bf" stroke="#ccfbf1"/><path d="M-72-40L0 0v80l-72-40z" fill="#0f766e"/><path d="M72-40L0 0v80l72-40z" fill="#115e59"/>
+  </g>
+  <g fill="none" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 12">
+    <path d="M250 125H420" stroke="#60a5fa"><animate attributeName="stroke-dashoffset" from="44" to="0" dur="1.5s" repeatCount="indefinite"/></path>
+    <path d="M580 125H750" stroke="#2dd4bf"><animate attributeName="stroke-dashoffset" from="44" to="0" dur="1.5s" repeatCount="indefinite"/></path>
+  </g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle" font-weight="700">
+    <text x="170" y="225" fill="#bfdbfe" font-size="16">FP32 WEIGHTS</text>
+    <text x="500" y="225" fill="#ddd6fe" font-size="16">DGMS SPARSITY</text>
+    <text x="830" y="225" fill="#99f6e4" font-size="16">INT8 / QUANTIZED</text>
+  </g>
+</svg>

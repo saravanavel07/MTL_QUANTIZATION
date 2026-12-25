@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+  <title id="title">3D multi-task learning pipeline</title>
+  <desc id="desc">Input flows into a shared ResNet 18 feature extractor and then into three task heads.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient>
+    <filter id="s"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#020617" flood-opacity=".65"/></filter>
+  </defs>
+  <rect width="1000" height="300" rx="20" fill="url(#panel)"/>
+  <g stroke="#334155" stroke-width="1" opacity=".35"><path d="M0 250H1000M100 300V0M300 300V0M500 300V0M700 300V0M900 300V0"/></g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#e2e8f0" font-weight="700">
+    <text x="500" y="36" font-size="20" letter-spacing="3">SHARED MULTI-TASK ARCHITECTURE</text>
+  </g>
+  <g filter="url(#s)">
+    <g transform="translate(105 155)">
+      <path d="M-55-38L0-66l55 28-55 30z" fill="#38bdf8" stroke="#bae6fd"/><path d="M-55-38L0-8v76l-55-30z" fill="#0369a1" stroke="#38bdf8"/><path d="M55-38L0-8v76l55-30z" fill="#075985" stroke="#0ea5e9"/>
+      <text x="0" y="88" fill="#bae6fd" font-size="14">IMAGE</text>
+    </g>
+    <g transform="translate(355 155)">
+      <animateTransform attributeName="transform" type="translate" values="355 155;355 145;355 155" dur="3s" repeatCount="indefinite"/>
+      <path d="M-80-44L0-84l80 40-80 44z" fill="#6366f1" stroke="#c7d2fe"/><path d="M-80-44L0 0v88l-80-44z" fill="#3730a3" stroke="#818cf8"/><path d="M80-44L0 0v88l80-44z" fill="#312e81" stroke="#6366f1"/>
+      <g fill="#e0e7ff"><circle cx="-35" cy="-18" r="5"/><circle cx="0" cy="-36" r="5"/><circle cx="35" cy="-18" r="5"/><circle cx="-35" cy="28" r="5"/><circle cx="0" cy="10" r="5"/><circle cx="35" cy="28" r="5"/></g>
+      <text x="0" y="116" fill="#c7d2fe" font-size="14">RESNET-18 BACKBONE</text>
+    </g>
+  </g>
+  <g fill="none" stroke="#60a5fa" stroke-width="4" stroke-dasharray="9 12">
+    <path d="M160 155H275"><animate attributeName="stroke-dashoffset" from="42" to="0" dur="1.4s" repeatCount="indefinite"/></path>
+  </g>
+  <g filter="url(#s)">
+    <g transform="translate(710 95)"><path d="M-55-30L0-58l55 28-55 30z" fill="#7c3aed" stroke="#ddd6fe"/><path d="M-55-30L0 0v60l-55-30z" fill="#6d28d9"/><path d="M55-30L0 0v60l55-30z" fill="#4c1d95"/><text x="0" y="78" fill="#ddd6fe" font-size="13">ASPP · 40 CLASSES</text></g>
+    <g transform="translate(710 205)"><path d="M-55-30L0-58l55 28-55 30z" fill="#14b8a6" stroke="#99f6e4"/><path d="M-55-30L0 0v60l-55-30z" fill="#0f766e"/><path d="M55-30L0 0v60l55-30z" fill="#115e59"/><text x="0" y="78" fill="#99f6e4" font-size="13">DEPTH · 1 CHANNEL</text></g>
+  </g>
+  <g transform="translate(890 150)" filter="url(#s)">
+    <path d="M-55-30L0-58l55 28-55 30z" fill="#f59e0b" stroke="#fde68a"/><path d="M-55-30L0 0v60l-55-30z" fill="#b45309"/><path d="M55-30L0 0v60l55-30z" fill="#92400e"/><text x="0" y="78" fill="#fde68a" font-size="13">NORMAL · 3 CH</text>
+  </g>
+  <g fill="none" stroke-width="4" stroke-dasharray="9 12">
+    <path d="M435 155C520 155 545 95 655 95" stroke="#a78bfa"><animate attributeName="stroke-dashoffset" from="42" to="0" dur="1.5s" repeatCount="indefinite"/></path>
+    <path d="M435 155C520 155 545 205 655 205" stroke="#2dd4bf"><animate attributeName="stroke-dashoffset" from="42" to="0" dur="1.7s" repeatCount="indefinite"/></path>
+    <path d="M435 155C560 155 730 150 835 150" stroke="#fbbf24"><animate attributeName="stroke-dashoffset" from="42" to="0" dur="1.9s" repeatCount="indefinite"/></path>
+  </g>
+</svg>
