@@ -1,6 +1,13 @@
 # MTL Quantization for Multi-Task Learning
 
 <p align="center">
+  <a href="#project-at-a-glance">Overview</a> ·
+  <a href="#live-3d-system-flow">3D visuals</a> ·
+  <a href="#setup">Setup</a> ·
+  <a href="#running-experiments">Run experiments</a>
+</p>
+
+<p align="center">
   <img src="./assets/mtl-3d-hero.svg" alt="Animated 3D MTL Quantization neural-network hero" />
 </p>
 
@@ -8,9 +15,9 @@
   <img src="./assets/mtl-typing.svg" alt="Animated MTL Quantization project tagline" />
 </p>
 
-A research project exploring model compression in **multi-task dense prediction** with PyTorch. The experiments combine a shared ResNet-18 feature extractor with task-specific prediction heads and investigate sparsity and quantization workflows.
+A research project exploring model compression in **multi-task dense prediction** with PyTorch. The experiments combine a shared ResNet-18 feature extractor with task-specific prediction heads and investigate DGMS sparsity and PyTorch quantization workflows.
 
-> The animated banner and typing text are decorative README visuals hosted externally. They do not represent live training, model inference, or experiment results.
+> The animated banner and typing text are lightweight, repository-hosted SVG visuals. They are decorative and do not represent live training, model inference, or experiment results.
 
 ## Project at a glance
 
