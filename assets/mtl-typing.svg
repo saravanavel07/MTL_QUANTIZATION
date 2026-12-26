@@ -4,18 +4,26 @@
     <linearGradient id="txt" x1="0" x2="1"><stop stop-color="#67e8f9"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient>
   </defs>
   <rect width="760" height="62" rx="31" fill="#0f172a" stroke="#1e293b"/>
+  <circle cx="28" cy="31" r="4" fill="#34d399">
+    <animate attributeName="r" values="4;7;4" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;.45;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
   <g font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="700" fill="url(#txt)" text-anchor="middle">
     <text x="380" y="39" opacity="1">
       Compressing multi-task vision models
-      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.28;.34;.94;1" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0;0;0;1" keyTimes="0;.18;.24;.72;.78;1" dur="10s" repeatCount="indefinite"/>
     </text>
     <text x="380" y="39" opacity="0">
       PyTorch · Quantization · Sparse Learning
-      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.28;.34;.62;.68" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.18;.24;.42;.48;1" dur="10s" repeatCount="indefinite"/>
     </text>
     <text x="380" y="39" opacity="0">
       Segmentation · Depth · Surface Normals
-      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.62;.68;.94;1" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.42;.48;.72;.78;1" dur="10s" repeatCount="indefinite"/>
+    </text>
+    <text x="380" y="39" opacity="0">
+      Shared features · Task-specific heads
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.72;.78;1;1;1" dur="10s" repeatCount="indefinite"/>
     </text>
   </g>
 </svg>

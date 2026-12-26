@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+  <title id="title">Animated MTL evaluation flow</title>
+  <desc id="desc">Predictions for segmentation, normals, and depth are evaluated and summarized in plots.</desc>
+  <defs>
+    <linearGradient id="efbg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#172554"/></linearGradient>
+    <filter id="efshadow"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#020617" flood-opacity=".7"/></filter>
+  </defs>
+  <rect width="1000" height="280" rx="22" fill="url(#efbg)"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#e2e8f0" font-weight="700">
+    <text x="500" y="36" font-size="20" letter-spacing="3">EVALUATION &amp; REPORTING</text>
+  </g>
+
+  <g transform="translate(120 145)" filter="url(#efshadow)">
+    <animateTransform attributeName="transform" type="translate" values="120 145;120 137;120 145" dur="3.2s" repeatCount="indefinite"/>
+    <rect x="-65" y="-50" width="130" height="100" rx="16" fill="#075985" stroke="#38bdf8"/>
+    <text x="0" y="-8" fill="#e0f2fe" font-size="14">VALIDATION</text>
+    <text x="0" y="18" fill="#bae6fd" font-size="12">NYU-V2</text>
+  </g>
+
+  <g transform="translate(350 145)" filter="url(#efshadow)">
+    <animateTransform attributeName="transform" type="translate" values="350 145;350 137;350 145" dur="3.6s" repeatCount="indefinite"/>
+    <rect x="-75" y="-78" width="150" height="156" rx="16" fill="#1e1b4b" stroke="#818cf8"/>
+    <g stroke="#a78bfa" stroke-width="3" fill="none">
+      <path d="M-45-45H45M-45-15H45M-45 15H45M-45 45H45"/>
+    </g>
+    <g fill="#c7d2fe"><circle cx="-28" cy="-45" r="4"/><circle cx="2" cy="-15" r="4"/><circle cx="28" cy="15" r="4"/><circle cx="-12" cy="45" r="4"/></g>
+    <text x="0" y="78" fill="#ddd6fe" font-size="13">TASK HEADS</text>
+  </g>
+
+  <g filter="url(#efshadow)" font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle">
+    <g transform="translate(590 82)">
+      <animateTransform attributeName="transform" type="translate" values="590 82;590 74;590 82" dur="3s" repeatCount="indefinite"/>
+      <rect x="-58" y="-34" width="116" height="68" rx="14" fill="#5b21b6" stroke="#c4b5fd"/>
+      <text x="0" y="5" fill="#ede9fe" font-size="13">SEGMENTATION</text>
+    </g>
+    <g transform="translate(590 145)">
+      <animateTransform attributeName="transform" type="translate" values="590 145;590 137;590 145" dur="3.4s" repeatCount="indefinite"/>
+      <rect x="-58" y="-34" width="116" height="68" rx="14" fill="#0f766e" stroke="#5eead4"/>
+      <text x="0" y="5" fill="#ccfbf1" font-size="13">NORMALS</text>
+    </g>
+    <g transform="translate(590 208)">
+      <animateTransform attributeName="transform" type="translate" values="590 208;590 200;590 208" dur="3.8s" repeatCount="indefinite"/>
+      <rect x="-58" y="-34" width="116" height="68" rx="14" fill="#92400e" stroke="#fbbf24"/>
+      <text x="0" y="5" fill="#fef3c7" font-size="13">DEPTH</text>
+    </g>
+  </g>
+
+  <g fill="none" stroke-width="4" stroke-dasharray="9 12">
+    <path d="M185 145H275" stroke="#38bdf8"><animate attributeName="stroke-dashoffset" from="44" to="0" dur="1.4s" repeatCount="indefinite"/></path>
+    <path d="M425 145C470 145 470 82 532 82" stroke="#c4b5fd"><animate attributeName="stroke-dashoffset" from="44" to="0" dur="1.6s" repeatCount="indefinite"/></path>
+    <path d="M425 145H532" stroke="#5eead4"><animate attributeName="stroke-dashoffset" from="44" to="0" dur="1.6s" repeatCount="indefinite"/></path>
+    <path d="M425 145C470 145 470 208 532 208" stroke="#fbbf24"><animate attributeName="stroke-dashoffset" from="44" to="0" dur="1.8s" repeatCount="indefinite"/></path>
+  </g>
+
+  <g transform="translate(830 145)" filter="url(#efshadow)">
+    <rect x="-82" y="-70" width="164" height="140" rx="16" fill="#111827" stroke="#94a3b8"/>
+    <g stroke="#475569" stroke-width="1"><path d="M-60-45H60M-60-15H60M-60 15H60M-60 45H60"/></g>
+    <polyline points="-60,35 -38,20 -18,24 4,4 28,-12 60,-28" fill="none" stroke="#67e8f9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="stroke-dasharray" values="0 220;220 220" dur="2.8s" repeatCount="indefinite"/>
+    </polyline>
+    <text x="0" y="82" fill="#cbd5e1" font-size="13" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif">METRICS + PLOTS</text>
+  </g>
+  <g fill="none" stroke="#67e8f9" stroke-width="4" stroke-dasharray="9 12">
+    <path d="M648 82C710 82 700 145 748 145"><animate attributeName="stroke-dashoffset" from="44" to="0" dur="1.5s" repeatCount="indefinite"/></path>
+    <path d="M648 145H748"><animate attributeName="stroke-dashoffset" from="44" to="0" dur="1.5s" repeatCount="indefinite"/></path>
+    <path d="M648 208C710 208 700 145 748 145"><animate attributeName="stroke-dashoffset" from="44" to="0" dur="1.7s" repeatCount="indefinite"/></path>
+  </g>
+</svg>

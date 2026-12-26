@@ -14,6 +14,10 @@
   <g opacity=".15" stroke="#60a5fa">
     <path d="M0 350H1200M0 300H1200M0 250H1200M100 420V0M250 420V0M400 420V0M550 420V0M700 420V0M850 420V0M1000 420V0M1150 420V0"/>
   </g>
+  <path d="M0 24H1200" stroke="#67e8f9" stroke-width="2" opacity=".45">
+    <animate attributeName="y1" values="24;396;24" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="y2" values="24;396;24" dur="8s" repeatCount="indefinite"/>
+  </path>
   <g opacity=".65" fill="#93c5fd">
     <circle cx="92" cy="85" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
     <circle cx="1060" cy="74" r="2"><animate attributeName="opacity" values="1;.2;1" dur="2.4s" repeatCount="indefinite"/></circle>

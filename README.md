@@ -3,6 +3,7 @@
 <p align="center">
   <a href="#project-at-a-glance">Overview</a> ·
   <a href="#live-3d-system-flow">3D visuals</a> ·
+  <a href="#training-and-evaluation-motion">Motion</a> ·
   <a href="#setup">Setup</a> ·
   <a href="#running-experiments">Run experiments</a>
 </p>
@@ -71,6 +72,18 @@ The project explores two related compression workflows: custom `DGMSConv` layer 
 </p>
 
 The scenes are lightweight, repository-hosted SVG animations: shared-feature extraction, task-specific ASPP heads, sparsity, and FP32-to-INT8 quantization. The visuals are decorative and do not represent live training or inference results.
+
+## Training and evaluation motion
+
+<p align="center">
+  <img src="./assets/mtl-training-loop.svg" alt="Animated training loop for data, forward pass, losses, gradients, and checkpoints" />
+</p>
+
+<p align="center">
+  <img src="./assets/mtl-evaluation-flow.svg" alt="Animated evaluation flow for segmentation, normals, depth, metrics, and comparison plots" />
+</p>
+
+These compact scenes visualize the experiment workflow without requiring a JavaScript or app framework. GitHub renders them directly as SVG animations.
 
 ## Repository structure
 

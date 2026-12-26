@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+  <title id="title">Animated MTL training loop</title>
+  <desc id="desc">Data moves through the shared model, task heads, losses, gradients, optimization, and checkpoints.</desc>
+  <defs>
+    <linearGradient id="tlbg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#09111f"/><stop offset=".55" stop-color="#111827"/><stop offset="1" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="tlcyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
+    <linearGradient id="tlviolet" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+    <filter id="tlshadow"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#020617" flood-opacity=".75"/></filter>
+  </defs>
+  <rect width="1000" height="300" rx="22" fill="url(#tlbg)"/>
+  <g opacity=".15" stroke="#64748b">
+    <path d="M0 70H1000M0 150H1000M0 230H1000M125 0V300M375 0V300M625 0V300M875 0V300"/>
+  </g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#e2e8f0" font-weight="700">
+    <text x="500" y="38" font-size="20" letter-spacing="3">TRAINING LOOP</text>
+  </g>
+
+  <g filter="url(#tlshadow)" font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle">
+    <g transform="translate(125 150)">
+      <animateTransform attributeName="transform" type="translate" values="125 150;125 142;125 150" dur="3s" repeatCount="indefinite"/>
+      <rect x="-58" y="-52" width="116" height="104" rx="16" fill="#0c4a6e" stroke="#38bdf8"/>
+      <path d="M-28-20h56v40h-56z" fill="#e0f2fe" opacity=".9"/>
+      <circle cx="-12" cy="-5" r="5" fill="#38bdf8"/><circle cx="10" cy="4" r="5" fill="#38bdf8"/>
+      <text x="0" y="78" fill="#bae6fd" font-size="14">BATCH DATA</text>
+    </g>
+    <g transform="translate(350 150)">
+      <animateTransform attributeName="transform" type="translate" values="350 150;350 142;350 150" dur="3.4s" repeatCount="indefinite"/>
+      <rect x="-72" y="-52" width="144" height="104" rx="16" fill="#312e81" stroke="#818cf8"/>
+      <g fill="#e0e7ff"><circle cx="-38" cy="-18" r="7"/><circle cx="-10" cy="-28" r="7"/><circle cx="18" cy="-18" r="7"/><circle cx="42" cy="-4" r="7"/><circle cx="-38" cy="24" r="7"/><circle cx="-10" cy="14" r="7"/><circle cx="18" cy="24" r="7"/><circle cx="42" cy="36" r="7"/></g>
+      <text x="0" y="78" fill="#c7d2fe" font-size="14">SHARED + HEADS</text>
+    </g>
+    <g transform="translate(575 150)">
+      <animateTransform attributeName="transform" type="translate" values="575 150;575 142;575 150" dur="3.8s" repeatCount="indefinite"/>
+      <rect x="-58" y="-52" width="116" height="104" rx="16" fill="#581c87" stroke="#c084fc"/>
+      <text x="0" y="-10" fill="#f3e8ff" font-size="16">L1 · CE · L1</text>
+      <text x="0" y="14" fill="#d8b4fe" font-size="12">TASK LOSSES</text>
+      <text x="0" y="78" fill="#e9d5ff" font-size="14">LOSSES</text>
+    </g>
+    <g transform="translate(800 150)">
+      <animateTransform attributeName="transform" type="translate" values="800 150;800 142;800 150" dur="4.2s" repeatCount="indefinite"/>
+      <rect x="-62" y="-52" width="124" height="104" rx="16" fill="#134e4a" stroke="#2dd4bf"/>
+      <path d="M-32 22l16-38 16 22 16-42 16 58" fill="none" stroke="#99f6e4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/>
+      </path>
+      <text x="0" y="78" fill="#99f6e4" font-size="14">BACKPROP</text>
+    </g>
+  </g>
+
+  <g fill="none" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 12">
+    <path d="M183 150H278" stroke="url(#tlcyan)"><animate attributeName="stroke-dashoffset" from="44" to="0" dur="1.4s" repeatCount="indefinite"/></path>
+    <path d="M422 150H517" stroke="url(#tlviolet)"><animate attributeName="stroke-dashoffset" from="44" to="0" dur="1.6s" repeatCount="indefinite"/></path>
+    <path d="M633 150H738" stroke="#2dd4bf"><animate attributeName="stroke-dashoffset" from="44" to="0" dur="1.8s" repeatCount="indefinite"/></path>
+  </g>
+
+  <g transform="translate(930 150)" font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle" filter="url(#tlshadow)">
+    <rect x="-55" y="-52" width="110" height="104" rx="16" fill="#78350f" stroke="#fbbf24"/>
+    <path d="M-24-22h48v44h-48z" fill="#fde68a"/>
+    <path d="M-24-22l12 12h24l12-12" fill="#f59e0b"/>
+    <text x="0" y="78" fill="#fde68a" font-size="14">CHECKPOINT</text>
+  </g>
+  <path d="M862 150C890 150 900 150 875 150" fill="none" stroke="#fbbf24" stroke-width="5" stroke-dasharray="10 12">
+    <animate attributeName="stroke-dashoffset" from="44" to="0" dur="1.8s" repeatCount="indefinite"/>
+  </path>
+</svg>
